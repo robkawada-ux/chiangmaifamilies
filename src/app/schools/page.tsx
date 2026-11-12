@@ -56,6 +56,12 @@ export default function SchoolsPage() {
       />
       <div className="mx-auto max-w-6xl px-4 py-12">
         <SchoolDirectory />
+        <p className="mt-10 text-center text-sm text-neutral-600">
+          Considering other cities? See{" "}
+          <a href="https://www.bkkfamilies.com/schools" className="font-semibold text-orange">international schools in Bangkok</a>{" "}
+          and{" "}
+          <a href="https://www.phuketfamilies.com/schools" className="font-semibold text-orange">international schools in Phuket</a>.
+        </p>
       </div>
     </>
   );
