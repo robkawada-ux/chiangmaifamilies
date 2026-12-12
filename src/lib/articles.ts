@@ -211,6 +211,8 @@ export const ARTICLES: Article[] = [
       "title": "Chiang Mai Burning Season with Kids: Air Quality, Schools and Staying Safe",
       "category": "Health",
       "date": "2026-12-12",
+      "heroImage": "/images/articles/chiang-mai-burning-season-air-quality-with-kids/burning-rice-field-smoke.jpg",
+      "heroAlt": "A farmer walks through thick smoke from a burning rice field in northern Thailand during burning season",
       "excerpt": "When Chiang Mai's smoke season runs, how bad it got in 2026, how to read the AQI, what to ask your school, how to protect children at home, and where to go indoors.",
       "metaDescription": "Chiang Mai burning season with kids: when the smoke peaks, how to read the AQI, masks, purifiers, school questions, indoor activities and where to check air quality.",
       "keywords": [
