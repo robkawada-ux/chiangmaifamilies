@@ -225,6 +225,13 @@ export const ARTICLES: Article[] = [
           "indoor activities chiang mai kids",
           "chiang mai haze"
       ],
+      "images": [
+        {
+          "src": "/images/articles/chiang-mai-burning-season-air-quality-with-kids/smoke-satellite-southeast-asia.jpg",
+          "alt": "Satellite image showing a layer of smoke over Myanmar, Thailand, Laos and Cambodia in Southeast Asia",
+          "afterParagraph": 1
+        }
+      ],
       "headings": [
           {
               "beforeParagraph": 1,
@@ -249,7 +256,7 @@ export const ARTICLES: Article[] = [
       ],
       "body": [
           "Chiang Mai is a lovely place to raise children for most of the year, but from roughly February to April the north fills with smoke, and in 2026 the city was ranked among the most polluted in the world. This guide explains when the season runs, how to read the air quality, what to ask your child's school, how to protect children at home, and where to go on the bad days.",
-          "**Season.** Smoke builds from February, peaks in March and usually clears when the rains arrive in May. The wider burning period is January to April, and the timing varies by year ([Thailand Starter Kit](https://www.thailandstarterkit.com/health/chiang-mai-burning-season-expats/); [Chiang Rai Times](https://www.chiangraitimes.com/health/air-quality-children-northern-thailand/)). The cause is seasonal burning across the north: satellites counted 651 hotspots on 30 March 2026 ([Chiang Mai CityLife](https://www.chiangmaicitylife.com/citynews/general/chiang-mais-stadiums-fall-silent-as-smog-crisis-enters-fifth-day/)), and IQAir says air improves with rain and when regional burning drops ([IQAir](https://www.iqair.com/newsroom/chiang-mai-among-top-10-most-polluted-cities-in-the-world-4-16-2026)). The province's open-burning ban ran from 1 January to 31 May in 2026.",
+          "**Season.** Smoke builds from February, peaks in March and usually clears when the rains arrive in May. The wider burning period is January to April, and the timing varies by year ([Thailand Starter Kit](https://www.thailandstarterkit.com/health/chiang-mai-burning-season-expats/); [Chiang Rai Times](https://www.chiangraitimes.com/health/air-quality-children-northern-thailand/)). The cause is seasonal burning across the north: satellites counted 651 hotspots on 30 March 2026 ([Chiang Mai CityLife](https://www.chiangmaicitylife.com/citynews/general/chiang-mais-stadiums-fall-silent-as-smog-crisis-enters-fifth-day/)), and IQAir says air improves with rain and when regional burning drops ([IQAir](https://www.iqair.com/newsroom/chiang-mai-among-top-10-most-polluted-cities-in-the-world-4-16-2026)). The province's open-burning ban ran from 1 January to 31 May in 2026. The satellite image below shows smoke hanging over Myanmar, Thailand, Laos and Cambodia at the same time, so Chiang Mai's air depends on burning across the region, not only inside the province.",
           "**The 2026 peak.** On 2 April Chiang Mai's AQI was 231 at 7am, ranked second worldwide ([The Nation, 2 Apr 2026](https://www.nationthailand.com/news/general/40064573)). On 1 April it was 235, the world's worst major city for a fourth day ([Thailand Starter Kit](https://www.thailandstarterkit.com/health/chiang-mai-burning-season-expats/)). The Nation reported a seven-day orange-level PM2.5 alert for Chiang Mai and 16 other northern provinces from 29 March to 4 April ([The Nation, 29 Mar 2026](https://www.nationthailand.com/news/general/40064388)).",
           "**The rest of the year.** IQAir gives Chiang Mai a 2025 annual average of 18.2 µg/m³, above the WHO annual guideline of 5, but far below the season's peaks ([IQAir, 16 Apr 2026](https://www.iqair.com/newsroom/chiang-mai-among-top-10-most-polluted-cities-in-the-world-4-16-2026)). Seasons differ each year, and rankings change day by day, so always check the date next to any reading you read.",
           "The same pattern repeats each year: patchy orange days in January, worsening through February, and the worst air in March into early April. The notes below cover the 2025/26 season. All readings are single stations or single hours unless stated, so they show the pattern, not a city average.",
