@@ -206,6 +206,92 @@ export const ARTICLES: Article[] = [
       "chiang mai sky lantern rules"
     ]
   },
+  {
+      "slug": "chiang-mai-burning-season-air-quality-with-kids",
+      "title": "Chiang Mai Burning Season with Kids: Air Quality, Schools and Staying Safe",
+      "category": "Health",
+      "date": "2026-12-12",
+      "excerpt": "When Chiang Mai's smoke season runs, how bad it got in 2026, how to read the AQI, what to ask your school, how to protect children at home, and where to go indoors.",
+      "metaDescription": "Chiang Mai burning season with kids: when the smoke peaks, how to read the AQI, masks, purifiers, school questions, indoor activities and where to check air quality.",
+      "keywords": [
+          "chiang mai burning season",
+          "chiang mai air quality kids",
+          "chiang mai smog with children",
+          "chiang mai pm2.5",
+          "chiang mai smoke season when",
+          "chiang mai air pollution schools",
+          "indoor activities chiang mai kids",
+          "chiang mai haze"
+      ],
+      "headings": [
+          {
+              "beforeParagraph": 1,
+              "text": "Burning season at a glance"
+          },
+          {
+              "beforeParagraph": 4,
+              "text": "Last season, month by month"
+          },
+          {
+              "beforeParagraph": 10,
+              "text": "How to read the air quality"
+          },
+          {
+              "beforeParagraph": 15,
+              "text": "Schools, home and masks"
+          },
+          {
+              "beforeParagraph": 19,
+              "text": "Escaping and indoor days"
+          }
+      ],
+      "body": [
+          "Chiang Mai is a lovely place to raise children for most of the year, but from roughly February to April the north fills with smoke, and in 2026 the city was ranked among the most polluted in the world. This guide explains when the season runs, how to read the air quality, what to ask your child's school, how to protect children at home, and where to go on the bad days.",
+          "**Season.** Smoke builds from February, peaks in March and usually clears when the rains arrive in May. The wider burning period is January to April, and the timing varies by year ([Thailand Starter Kit](https://www.thailandstarterkit.com/health/chiang-mai-burning-season-expats/); [Chiang Rai Times](https://www.chiangraitimes.com/health/air-quality-children-northern-thailand/)). The cause is seasonal burning across the north: satellites counted 651 hotspots on 30 March 2026 ([Chiang Mai CityLife](https://www.chiangmaicitylife.com/citynews/general/chiang-mais-stadiums-fall-silent-as-smog-crisis-enters-fifth-day/)), and IQAir says air improves with rain and when regional burning drops ([IQAir](https://www.iqair.com/newsroom/chiang-mai-among-top-10-most-polluted-cities-in-the-world-4-16-2026)). The province's open-burning ban ran from 1 January to 31 May in 2026.",
+          "**The 2026 peak.** On 2 April Chiang Mai's AQI was 231 at 7am, ranked second worldwide ([The Nation, 2 Apr 2026](https://www.nationthailand.com/news/general/40064573)). On 1 April it was 235, the world's worst major city for a fourth day ([Thailand Starter Kit](https://www.thailandstarterkit.com/health/chiang-mai-burning-season-expats/)). The Nation reported a seven-day orange-level PM2.5 alert for Chiang Mai and 16 other northern provinces from 29 March to 4 April ([The Nation, 29 Mar 2026](https://www.nationthailand.com/news/general/40064388)).",
+          "**The rest of the year.** IQAir gives Chiang Mai a 2025 annual average of 18.2 µg/m³, above the WHO annual guideline of 5, but far below the season's peaks ([IQAir, 16 Apr 2026](https://www.iqair.com/newsroom/chiang-mai-among-top-10-most-polluted-cities-in-the-world-4-16-2026)). Seasons differ each year, and rankings change day by day, so always check the date next to any reading you read.",
+          "The same pattern repeats each year: patchy orange days in January, worsening through February, and the worst air in March into early April. The notes below cover the 2025/26 season. All readings are single stations or single hours unless stated, so they show the pattern, not a city average.",
+          "**January 2026.** The open-burning ban started on 1 January. On 2 January one hourly reading was 74 µg/m³ in Chai Prakan (orange), and 52 at Mae Hia ([Thairath](https://en.thairath.co.th/news/local/2905468)). On 17 January the government put the north at roughly 60 to 130 µg/m³ on its monitoring maps and advised children and other sensitive groups to stay indoors as much as possible ([Thairath](https://en.thairath.co.th/news/politic/2908344)).",
+          "**February 2026.** Nine national parks closed to visitors from 1 February. On 3 February hourly readings reached 72 (Mae Ai), 65 (Nakornping Hospital) and 62 (Chang Khoeng), and on 4 February the highest hourly reading was 77 in Chai Prakan ([CityLife](https://www.chiangmaicitylife.com/citynews/general/air-quality-in-chiang-mai-begins-to-affect-public-health-as-pm2-5-levels-rise/)). On 18 February Hang Dong read 71.3 at 8am ([The Nation](https://www.nationthailand.com/news/general/40062668)). Satellites counted 182 hotspots in Chiang Mai from 1 January to 17 February ([CityLife](https://www.chiangmaicitylife.com/citynews/general/door-to-door-awareness-raising-about-air-pollution-and-burning/)).",
+          "**Early March 2026.** On 4 March PM2.5 was above the standard in 16 northern provinces, ranging from 18.4 to 112.7 ([The Nation](https://www.nationthailand.com/blogs/news/general/40063306)), and Hang Dong hit 215 µg/m³ in an hourly reading ([Thairath](https://en.thairath.co.th/news/local/2917833)). On 5 March the Chang Phueak station averaged 72.6 over 24 hours and Doi Suthep was not visible from the city ([The Nation](https://www.nationthailand.com/news/general/40063338)).",
+          "**Late March to April 2026.** This was the peak described above, with an AQI of 231 to 235 and a world top-two ranking in the first days of April.",
+          "The season before looked similar. On 6 March 2025, 28 provinces were above the standard, including Chiang Mai ([The Star](https://www.thestar.com.my/aseanplus/aseanplus-news/2025/03/06/pm25-levels-rise-across-28-provinces-in-thailand)). On 22 March 2025, IQAir ranked Chiang Mai fifth worst worldwide, and 25 districts were above 37.5 µg/m³, with Hot highest at 144.6 ([The Thaiger](https://thethaiger.com/news/national/toxic-haze-chiang-mai-at-no-5-globally-for-poor-air-quality)). Plan for the same window in 2027: roughly February to early April, worst in March.",
+          "Check the reading every morning in season, and decide the day's plan from it. The bands below are the US-style AQI scale used by The Nation and IQAir. The advice is general guidance for children, not an official Thai rule ([Chiang Rai Times](https://www.chiangraitimes.com/health/air-quality-children-northern-thailand/)).",
+          "**AQI 0 to 50, Good:** normal activity. **51 to 100, Moderate:** normal activity for most children. **101 to 150, Unhealthy for sensitive groups:** reduce outdoor activity. **151 to 200, Unhealthy:** avoid prolonged or strenuous outdoor activity. **201 to 300, Very unhealthy:** keep children indoors where possible. **301 and up, Hazardous:** stay indoors with filtered air. The last two lines are our reading of the scale: the sources give the bands and general advice to avoid outdoor activity at these levels, not a rule for each band.",
+          "For PM2.5 itself, Thailand's 24-hour limit is 37.5 µg/m³ and the WHO guideline is 15 µg/m³ ([Thailand Starter Kit](https://www.thailandstarterkit.com/health/chiang-mai-burning-season-expats/)).",
+          "**Where to check.** Air4Thai (the Pollution Control Department's app and site), Check Dust, IQAir, AQICN, and Chiang Mai University's DustBoy sensors for local readings. The GISTDA fire map shows satellite hotspots. Air4Thai's 24-hour averages can read lower than real-time sensors, and a single monitor, such as the 409 µg/m³ reading at Nakornping Hospital on 4 April 2026, is not a city average.",
+          "**Symptoms to watch.** Coughing, wheezing, sore throats, irritated eyes, chest tightness and nosebleeds. UNICEF reports parents often put nosebleeds down to the cold ([UNICEF Thailand](https://www.unicef.org/thailand/stories/breathing-dark-0)). Children with asthma or allergies are more vulnerable, and a doctor should advise on their plan before the season starts.",
+          "**Schools.** We did not find published smoke-season policies from Prem, Lanna, CMIS, NIS or Panyaden, so ask each school directly before enrolling. Useful questions: at what AQI does it move break and PE indoors, does it have clean air rooms, how does it tell parents about indoor days, and does it ever close. Public figures show what the province offered in 2026: 2,004 clean air rooms across Chiang Mai, including 559 rooms in 417 child development centres and 269 rooms in 110 educational institutions ([The Nation, 29 Mar 2026](https://www.nationthailand.com/news/general/40064388)). UNICEF describes a child development centre that cancels outdoor activity on high-pollution days, where more than 20 of 60 children were absent in one week. Our [schools directory](/schools) lists the international schools to ask.",
+          "**At home.** Keep windows and doors closed on bad days and run a HEPA air purifier in the room where children sleep. Use air conditioning on recirculate, but do not seal a room so tightly that it gets dangerously hot ([Chiang Rai Times](https://www.chiangraitimes.com/health/air-quality-children-northern-thailand/)). Avoid incense, candles and smoking indoors.",
+          "**Masks.** Surgical masks do not filter PM2.5. N95, KN95 or FFP2 masks work only if they seal well. Young children often cannot tolerate or fit a respirator, and infants and toddlers should not wear one ([The Nation](https://www.nationthailand.com/health-wellness/40064671); [Chiang Rai Times](https://www.chiangraitimes.com/health/air-quality-children-northern-thailand/)). For small children, indoor filtered air matters more than a mask.",
+          "Purifier and mask advice from IQAir and Thailand Starter Kit comes from commercial sites that sell related products or insurance, so compare it with independent sources before you buy.",
+          "**Leaving for the worst weeks.** Forum-based suggestions in [Thailand Starter Kit](https://www.thailandstarterkit.com/health/chiang-mai-burning-season-expats/) name Phuket, Koh Samui, Koh Phangan and Da Nang, and advise against Pai and Chiang Rai. These are opinions, not measurements. The Nation's table for 2 April 2026 showed Surat Thani, the gateway to Koh Samui, at AQI 152, so check live readings before booking. School breaks may not line up with the March peak, so check your school's calendar first.",
+          "**Indoor options in Chiang Mai.** From our [activities directory](/activities), confirm each is indoors and open before you go: Bouncetopia, 50FLY! Family Entertainment Center, After School Climbing Club, Chiang Mai Rock Climbing Adventures, Sangdao Performing Arts School, Noina Art Studio, and the kids' classes at Decathlon Chiang Mai (futsal and basketball). Public pools and museums are other options, but we have not verified their indoor facilities. For school holidays, see our [Chiang Mai camps directory](/camps).",
+          "Air quality changes by the day, so treat this page as a guide to the pattern and use a live reading for each decision. We update it each season."
+      ],
+      "faq": [
+          {
+              "question": "When is burning season in Chiang Mai?",
+              "answer": "Smoke builds from February, peaks in March and usually clears when the rains arrive in May. The wider burning period is January to April, and the timing varies by year."
+          },
+          {
+              "question": "How bad was Chiang Mai's air in 2026?",
+              "answer": "On 2 April 2026 Chiang Mai's AQI was 231 at 7am, ranked second worst in the world, and it was 235 on 1 April, the world's worst major city for a fourth day running."
+          },
+          {
+              "question": "Is Chiang Mai safe for children during burning season?",
+              "answer": "Most of the year the air is much better, but in February to April children, especially those with asthma or allergies, should stay indoors on high AQI days, use a HEPA purifier at home and follow their school's indoor day policy. Ask your doctor for a plan before the season."
+          },
+          {
+              "question": "Do masks protect children from smoke in Chiang Mai?",
+              "answer": "Surgical masks do not filter PM2.5, and N95, KN95 or FFP2 masks only work if they seal well. Young children often cannot fit or tolerate them, and infants and toddlers should not wear one, so indoor filtered air matters more."
+          },
+          {
+              "question": "Where can I check Chiang Mai air quality?",
+              "answer": "Air4Thai, Check Dust, IQAir, AQICN and Chiang Mai University's DustBoy sensors give readings, and the GISTDA fire map shows satellite hotspots. Single monitors are not a city average."
+          }
+      ]
+  },
 ];
 
 export function getArticle(slug: string) {
