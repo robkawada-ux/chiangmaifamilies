@@ -276,7 +276,8 @@ export const ARTICLES: Article[] = [
           "Purifier and mask advice from IQAir and Thailand Starter Kit comes from commercial sites that sell related products or insurance, so compare it with independent sources before you buy.",
           "**Leaving for the worst weeks.** Forum-based suggestions in [Thailand Starter Kit](https://www.thailandstarterkit.com/health/chiang-mai-burning-season-expats/) name Phuket, Koh Samui, Koh Phangan and Da Nang, and advise against Pai and Chiang Rai. These are opinions, not measurements. The Nation's table for 2 April 2026 showed Surat Thani, the gateway to Koh Samui, at AQI 152, so check live readings before booking. School breaks may not line up with the March peak, so check your school's calendar first.",
           "**Indoor options in Chiang Mai.** From our [activities directory](/activities), confirm each is indoors and open before you go: Bouncetopia, 50FLY! Family Entertainment Center, After School Climbing Club, Chiang Mai Rock Climbing Adventures, Sangdao Performing Arts School, Noina Art Studio, and the kids' classes at Decathlon Chiang Mai (futsal and basketball). Public pools and museums are other options, but we have not verified their indoor facilities. For school holidays, see our [Chiang Mai camps directory](/camps).",
-          "Air quality changes by the day, so treat this page as a guide to the pattern and use a live reading for each decision. We update it each season."
+          "Air quality changes by the day, so treat this page as a guide to the pattern and use a live reading for each decision. We update it each season.",
+      "Article written by Rob Kawada"
       ],
       "faq": [
           {
