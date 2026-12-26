@@ -4,6 +4,7 @@ import { ACTIVITIES } from "@/lib/activities";
 import { CAMPS } from "@/lib/camps";
 import { ARTICLES } from "@/lib/articles";
 import { SITE } from "@/lib/seo";
+import { TH_LAUNCHED, ZH_LAUNCHED, twinPaths, hreflangLanguages, localPath, type TrLang } from "@/lib/i18n";
 
 export const baseUrl = SITE;
 
@@ -47,5 +48,26 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  return [...staticPages, ...articlePages, ...schoolPages, ...campPages, ...activityPages];
+  const english = [...staticPages, ...articlePages, ...schoolPages, ...campPages, ...activityPages];
+
+  // Thai and Chinese twins. Every page that exists in more than one launched
+  // language lists all its versions (hreflang alternates), and each
+  // translated URL is listed in its own right with the same alternates.
+  const langs: TrLang[] = [...(TH_LAUNCHED ? ["th" as const] : []), ...(ZH_LAUNCHED ? ["zh" as const] : [])];
+  const twins = Object.fromEntries(langs.map((l) => [l, new Set(twinPaths(l))])) as Record<TrLang, Set<string>>;
+  const out: MetadataRoute.Sitemap = [];
+  for (const entry of english) {
+    const enPath = entry.url === baseUrl ? "/" : entry.url.slice(baseUrl.length);
+    const has = langs.filter((l) => twins[l].has(enPath));
+    if (has.length === 0) {
+      out.push(entry);
+      continue;
+    }
+    const alternates = { languages: hreflangLanguages(enPath) };
+    out.push({ ...entry, alternates });
+    for (const l of has) {
+      out.push({ ...entry, url: `${baseUrl}${localPath(l, enPath)}`, alternates });
+    }
+  }
+  return out;
 }

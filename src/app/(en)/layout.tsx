@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import "./globals.css";
+import "../globals.css";
 import Nav from "@/components/ui/Nav";
 import Footer from "@/components/ui/Footer";
 import { Analytics } from "@vercel/analytics/react";
 import { SITE, SITE_NAME, GA_MEASUREMENT_ID } from "@/lib/seo";
+import { launchedTwins } from "@/lib/i18n";
 
 // Google Analytics: chiangmaifamilies.com has its own GA4 property, set by
 // GA_MEASUREMENT_ID in lib/seo.ts. Search Console is verified by a DNS TXT
@@ -37,7 +38,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className="flex min-h-screen flex-col bg-white font-body">
-        <Nav />
+        <Nav twins={launchedTwins()} />
         <main className="flex-1">{children}</main>
         <Footer />
         <Analytics />

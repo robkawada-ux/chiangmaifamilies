@@ -6,6 +6,12 @@
 const redirectMap = [];
 
 const nextConfig = {
+  // Two root layouts (the English (en) route group and /th, /zh), so Next
+  // needs a global 404 for URLs that match no route; see
+  // src/app/global-not-found.tsx.
+  experimental: {
+    globalNotFound: true,
+  },
   images: {
     remotePatterns: [{ protocol: "https", hostname: "**" }],
   },
